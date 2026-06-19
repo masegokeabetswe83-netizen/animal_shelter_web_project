@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Happy Tails Haven via phone, email, or message to learn about adoptions, volunteering, donations, and animal care support.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Happy Tails Haven">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Happy Tails Haven | Contact Us">
+    <meta property="og:description" content="Reach out to Happy Tails Haven for adoption questions, volunteer opportunities, or animal care support.">
+    <meta property="og:image" content="images_assets/dog.jpg.jpg">
+    <meta property="og:url" content="contact.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Happy Tails Haven | Contact Us">
+    <meta name="twitter:description" content="Reach out to Happy Tails Haven for adoption questions, volunteer opportunities, or animal care support.">
+    <meta name="twitter:image" content="images_assets/dog.jpg.jpg">
+    <link rel="canonical" href="contact.html">
+    <link rel="stylesheet" href="css_assets/mystyle.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <title>Happy Tails Haven | Contact Us</title>
+</head>
+<body>
+    <!--header-->
+    <header>
+        <nav class="navigation" aria-label="Primary navigation">
+        <table width="60%">
+            <tr>
+                <td><a href="index.html">Home</a></td>
+                <td><a href="about_us.html">About Us</a></td>
+                <td><a href="services.html">Services</a></td>
+                <td><a href="enquiries.html">Enquiries</a></td>
+                <td><a href="contact.html">Contact</a>
+                </td>
+            </tr>
+        </table>
+    </nav> 
+    </header>
+    <main>
+    <h1>Contact Happy Tails Haven</h1>
+    <p>Find us or send us a message below!</p>
+    <section class="contact-section">
+        <h2>Send us a message</h2>
+        <form id="contact-form" novalidate>
+            <label for="contact-name">Name</label><br>
+            <input type="text" id="contact-name" name="name" data-required="true" data-label="Name" placeholder="Enter your name">
+            <label for="contact-email">Email</label><br>
+            <input type="email" id="contact-email" name="email" data-required="true" data-label="Email address" placeholder="Enter your email">
+            <label for="contact-subject">Subject</label><br>
+            <input type="text" id="contact-subject" name="subject" data-required="true" data-label="Subject" placeholder="Subject of your message">
+            <label for="contact-message">Message</label><br>
+            <textarea id="contact-message" name="message" data-required="true" data-label="Message" rows="5" cols="40" placeholder="Type your message here"></textarea>
+            <div class="form-feedback" aria-live="polite"></div>
+            <input type="submit" value="Send Message">
+            <input type="reset" value="Clear">
+        </form>
+    </section>
+                <h3>Our Location 1</h3>
+                <p>
+                    Kruger Avenue<br>
+                    Lyttelton Manor<br>
+                    Centurion
+                </p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3590.633134355551!2d28.222722299999997!3d-25.848631499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e95668e6f56a883%3A0xe515737b2139de37!2sSPCA%20Centurion!5e0!3m2!1sen!2sza!4v1776411196872!5m2!1sen!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <h3>Location 2</h3>
+                <p>
+                    3 Klein Street, Lakefield, Benoni, 1501, South Africa
+                </p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.5722207990198!2d28.286754675414436!3d-26.17805777709269!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9517c8d051ceb1%3A0xc3dbb790c4292b93!2sBenoni%20SPCA!5e0!3m2!1sen!2sza!4v1776707504489!5m2!1sen!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <section class="map-section">
+        <h2>Interactive Shelter Map</h2>
+        <div id="shelter-map" class="map-container"></div>
+        <div class="map-locations">
+            <button class="location-card" type="button" data-lat="-25.8486315" data-lng="28.2227223" data-name="SPCA Centurion">SPCA Centurion</button>
+            <button class="location-card" type="button" data-lat="-26.1780578" data-lng="28.2867547" data-name="Benoni SPCA">Benoni SPCA</button>
+        </div>
+    </section>
+                <p>
+                <h3>Contact Details & Email</h3>
+                <p><strong>Main Office : </strong>012 664 5644</p>
+                <strong>Emergency : </strong>082 807 5671
+                </p>
+                <p><strong>Email : </strong>info@happytailshaven.org.za</p>
+                </p>
+                <p>
+                    <h3>Our Trading Hours</h3>
+                    <p><strong>Monday - Friday : </strong>08:00 - 16:00</p>
+                    <p><strong>Saturdays : </strong>08:00 - 13:00</p>
+                    <p><strong>Sundays : </strong>Closed (By Appointment Only)</p>
+                    <p><strong>Public Holidays : </strong>Closed</p>
+                </p>
+                <br><br>
+    </main>
+<footer>
+    <centre>
+        <p>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about_us.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="enquiries.html">Enquiries</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </p>
+      Happy Tails Haven - Nellmapius Drive, Centurion, 0157<br>
+      Email: info@happytailshaven.org.za | Phone: 012 664 5644<br> 
+    Copyright © <span id="footer-year">2026</span> Student Work by Keabetswe Letshwene
+    </centre>
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js_assets/myjavascript.js"></script>
+</body>
+</html>
